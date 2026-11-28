@@ -1,7 +1,8 @@
-
 # REST API Feature (task_debug_fastapi)
 
-# Hesaplama Modülü (task_d4c0a56c5a)
-Bu izole calisma alani Coder Agent tarafindan olusturulmustur.
-- **Moduller**: `models.py`, `api_feature.py`
-- **Tanim**: Pydantic tip dogrulamasi ve FastAPI APIRouter CRUD endpointleri.
+## Calculation Module (task_d4c0a56c5a)
+
+The Coder Agent created this isolated workspace.
+
+- **Modules** — `models.py` and `api_feature.py`
+- **Description** — Pydantic type validation and FastAPI APIRouter CRUD endpoints
